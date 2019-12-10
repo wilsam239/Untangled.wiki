@@ -1,4 +1,4 @@
-- [Home] (https://github.com/wilsam239/Untangled/wiki)
+- [Home](https://github.com/wilsam239/Untangled/wiki)
 - [Mouse](#)
 - [Vertex](#)
 - [Edge](#)
