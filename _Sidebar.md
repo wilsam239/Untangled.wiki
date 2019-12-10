@@ -1,4 +1,4 @@
-1. Home
-2. Levels
-   - Level Interface
-   - Level Editor
+Home
+Levels
+   [Level Interface] (https://github.com/wilsam239/Untangled/wiki/The-Level-Interface)
+   [Level Editor](https://github.com/wilsam239/Untangled/wiki/The-Level-Editor)
